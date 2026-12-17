@@ -180,6 +180,7 @@
     });
     setPose(anim ? "walk" : "front");
     say(cur.lines[0]);
+    document.dispatchEvent(new CustomEvent("snl:char", { detail: cur.id }));
   }
   $$(".pose[data-pose]").forEach(b => b.addEventListener("click", () => {
     if (b.dataset.pose === "anim") return toggleAnim();
@@ -488,6 +489,7 @@
     $(".book").scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "start" });
     renderRecent();
     toast(`Booked! Your ID is ${b.id}`);
+    document.dispatchEvent(new CustomEvent("snl:booked"));
   });
 
   $("#copyId").addEventListener("click", async () => {

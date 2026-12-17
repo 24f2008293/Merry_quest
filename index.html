@@ -17,6 +17,8 @@
 <body>
 
 <a class="skip" href="#about">Skip to content</a>
+<div class="vine" id="vine" aria-hidden="true"><span></span><img src="assets/icons/sprout.webp" alt=""></div>
+<canvas class="sparkles" id="sparkles" aria-hidden="true"></canvas>
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
@@ -33,6 +35,7 @@
     <a href="#features">Features</a>
     <a href="#worlds">Worlds</a>
     <a href="#gallery">Gallery</a>
+    <a href="#play">Play</a>
     <a href="#release">Release</a>
     <a href="#prebook" class="btn btn--leaf btn--sm">Pre-book Free</a>
   </nav>
@@ -43,11 +46,13 @@
 <section class="hero" id="home">
   <div class="hero__bg" aria-hidden="true"><img src="assets/img/env1.webp" alt=""></div>
   <div class="hero__shade"></div>
+  <div class="clouds" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="leaves" id="leaves" aria-hidden="true"></div>
   <div class="hero__inner">
     <div class="hero__copy">
       <img class="hero__logo" src="assets/img/logo.webp" alt="Sprouts and Lands official game logo" width="812" height="730">
       <h1 class="sr-only">Sprouts and Lands</h1>
-      <p class="hero__tag">Tiny sprouts. Big magic.</p>
+      <p class="hero__tag">Tiny sprouts. Big <span class="rot" id="rot">magic</span>.</p>
       <p class="hero__intro">Plant glowing seedlings, wander sunlit hills and bring quiet meadows back to life with five colourful companions in a cozy pixel-art adventure.</p>
       <div class="hero__ctas">
         <a href="#prebook" class="btn btn--leaf">Pre-book Now · Free</a>
@@ -56,7 +61,7 @@
       <p class="hero__date"><span class="pix">24 FEB 2027 · 3:30 PM IST</span><br>Free on Steam &amp; Epic Games Store</p>
     </div>
     <div class="hero__art">
-      <div class="hero__slides frame">
+      <div class="hero__slides frame tilt" data-tilt="8">
         <img src="assets/img/promo2.webp" alt="The five companions playing by a stream beside a giant sprout" class="is-on" width="1344" height="756">
         <img data-src="assets/img/promo1.webp" alt="The companions gardening at sunset" width="1344" height="756">
         <img data-src="assets/img/promo3.webp" alt="The companions gathered under a great tree at night" width="1344" height="756">
@@ -65,6 +70,7 @@
       <div class="hero__dots" id="heroDots" role="tablist" aria-label="Choose promotional artwork"></div>
     </div>
   </div>
+  <a href="#about" class="hero__scroll" aria-label="Scroll down"><span></span></a>
   <div class="parade" id="parade" aria-label="The companions are walking across the meadow. Tap one to make it hop."></div>
 </section>
 
@@ -145,13 +151,13 @@
       <h2 class="title">What makes it cozy</h2>
     </div>
     <div class="feat-grid">
-      <article class="feat reveal">
+      <article class="feat reveal tilt" data-tilt="7">
         <div class="feat__art"><img src="assets/img/env1-sm.webp" alt="Rolling green hills with a stream and a large tree" loading="lazy"></div>
         <img class="feat__icon" src="assets/icons/map.webp" alt="" loading="lazy">
         <h3>Whimsical Pixel World</h3>
         <p>Wander hand-crafted pixel landscapes full of rolling hills, winding paths, leafy trees and mushrooms, lit beautifully from bright mornings to starry twilights.</p>
       </article>
-      <article class="feat reveal">
+      <article class="feat reveal tilt" data-tilt="7">
         <div class="feat__art feat__art--chars">
           <img src="assets/chars/lily-front.webp" alt="Lily" loading="lazy"><img src="assets/chars/bob-front.webp" alt="Bob" loading="lazy"><img src="assets/chars/bat-front.webp" alt="Bat" loading="lazy"><img src="assets/chars/honey-front.webp" alt="Honey" loading="lazy"><img src="assets/chars/twinkle-front.webp" alt="Twinkle" loading="lazy">
         </div>
@@ -159,7 +165,7 @@
         <h3>Charming Companion Cast</h3>
         <p>Meet five distinct characters: Pink, Light Blue, Black, Yellow and Rainbow. Each brings their own lively charm to every outing and discovery.</p>
       </article>
-      <article class="feat reveal">
+      <article class="feat reveal tilt" data-tilt="7">
         <div class="feat__art feat__art--garden" id="miniGarden" title="Tap a plot to plant">
           <!-- filled by JS -->
         </div>
@@ -167,7 +173,7 @@
         <h3>Grow &amp; Nurture</h3>
         <p>Plant, water and care for sprouting flora as tiny shoots blossom into lush groves. <em>Try it: tap the plots above to plant and water.</em></p>
       </article>
-      <article class="feat reveal">
+      <article class="feat reveal tilt" data-tilt="7">
         <div class="feat__art"><img src="assets/img/env4-sm.webp" alt="A twilight lake with a willow tree, a dock and a waterfall" loading="lazy"></div>
         <img class="feat__icon" src="assets/icons/lantern.webp" alt="" loading="lazy">
         <h3>Relaxed Exploration</h3>
@@ -179,6 +185,7 @@
 
 <!-- ============ ENVIRONMENTS ============ -->
 <section class="section worlds" id="worlds">
+  <div class="fireflies" data-count="22" aria-hidden="true"></div>
   <div class="wrap">
     <div class="center reveal">
       <p class="eyebrow eyebrow--light">Environments</p>
@@ -219,9 +226,39 @@
   </div>
 </section>
 
+<!-- ============ MINI GAME ============ -->
+<section class="section play" id="play">
+  <div class="wrap">
+    <div class="center reveal">
+      <p class="eyebrow">Mini demo</p>
+      <h2 class="title">Seed Catcher</h2>
+      <p class="lede">Catch falling seeds, sun sprouts and rainbow seeds before they hit the ground. Dodge the logs! Move with your mouse, finger or the arrow keys.</p>
+    </div>
+    <div class="game reveal" id="game">
+      <div class="game__hud">
+        <span class="hud"><img src="assets/icons/coin.webp" alt="">Score <b id="gScore">0</b></span>
+        <span class="hud"><img src="assets/icons/lantern.webp" alt="">Time <b id="gTime">45</b></span>
+        <span class="hud" id="gLives" aria-label="Lives">♥♥♥</span>
+        <span class="hud"><img src="assets/icons/star.webp" alt="">Best <b id="gBest">0</b></span>
+      </div>
+      <div class="game__screen">
+        <canvas id="gCanvas" width="960" height="540" aria-label="Seed Catcher mini game"></canvas>
+        <div class="game__overlay" id="gOverlay">
+          <h3 class="pix" id="gTitle">Choose your companion</h3>
+          <p id="gMsg">Seeds +1 · Sun seeds +3 · Rainbow seeds +5 · Logs cost a heart</p>
+          <div class="game__chars" id="gChars"></div>
+          <button class="btn btn--leaf" id="gStart" type="button">▶ Start Game</button>
+        </div>
+        <button class="game__pause" id="gPause" type="button" aria-label="Pause" hidden>❚❚</button>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ============ RELEASE ============ -->
 <section class="section release" id="release">
   <div class="release__bg" aria-hidden="true"><img src="assets/img/env2.webp" alt="" loading="lazy"></div>
+  <div class="fireflies" data-count="26" aria-hidden="true"></div>
   <div class="wrap release__inner">
     <div class="center reveal">
       <p class="eyebrow eyebrow--light">Release information</p>
@@ -234,10 +271,10 @@
       <div><b id="cdS">00</b><span>Seconds</span></div>
     </div>
     <div class="info-grid reveal">
-      <div class="info panel"><img src="assets/icons/sunseed.webp" alt="" loading="lazy"><span>Release date</span><b>24 February 2027</b></div>
-      <div class="info panel"><img src="assets/icons/lantern.webp" alt="" loading="lazy"><span>Release time</span><b>3:30 PM IST</b></div>
-      <div class="info panel"><img src="assets/icons/bag.webp" alt="" loading="lazy"><span>Platforms</span><b>Steam &amp; Epic Games Store</b></div>
-      <div class="info panel"><img src="assets/icons/coin.webp" alt="" loading="lazy"><span>Price</span><b>Free</b></div>
+      <div class="info panel tilt" data-tilt="10"><img src="assets/icons/sunseed.webp" alt="" loading="lazy"><span>Release date</span><b>24 February 2027</b></div>
+      <div class="info panel tilt" data-tilt="10"><img src="assets/icons/lantern.webp" alt="" loading="lazy"><span>Release time</span><b>3:30 PM IST</b></div>
+      <div class="info panel tilt" data-tilt="10"><img src="assets/icons/bag.webp" alt="" loading="lazy"><span>Platforms</span><b>Steam &amp; Epic Games Store</b></div>
+      <div class="info panel tilt" data-tilt="10"><img src="assets/icons/coin.webp" alt="" loading="lazy"><span>Price</span><b>Free</b></div>
     </div>
     <div class="center reveal">
       <a href="#prebook" class="btn btn--leaf">Pre-book your free copy</a>
@@ -393,8 +430,12 @@
   <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next screenshot">›</button>
 </div>
 
+<button class="pet-toggle" id="petToggle" type="button" aria-pressed="true" title="Toggle your walking companion">🐾 <span>Buddy on</span></button>
+<div class="pet" id="pet" aria-hidden="true"><span class="pet__say" id="petSay"></span><img id="petImg" src="assets/chars/bob-front.webp" alt=""></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="script.js"></script>
+<script src="fx.js"></script>
+<script src="game.js"></script>
 </body>
 </html>
