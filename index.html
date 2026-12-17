@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sprouts and Lands | Official Website</title>
+<meta name="description" content="Sprouts and Lands: a cozy, whimsical pixel-art adventure by Mosslight Studio. Free on Steam and Epic Games Store, 24 February 2027. Pre-book now.">
+<meta property="og:title" content="Sprouts and Lands">
+<meta property="og:description" content="Tiny sprouts, big magic. Free on Steam and Epic Games Store, 24 Feb 2027.">
+<meta property="og:image" content="assets/img/promo4.webp">
+<meta name="theme-color" content="#3f6b3a">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/Minecraft.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/img/env1.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#about">Skip to content</a>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a href="#home" class="nav__brand" aria-label="Sprouts and Lands home">
+    <img src="assets/img/logo.webp" alt="" width="54" height="48">
+    <span>Sprouts&nbsp;&amp;&nbsp;Lands</span>
+  </a>
+  <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+    <span></span><span></span><span></span>
+  </button>
+  <nav class="nav__links" id="navLinks" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#characters">Characters</a>
+    <a href="#features">Features</a>
+    <a href="#worlds">Worlds</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#release">Release</a>
+    <a href="#prebook" class="btn btn--leaf btn--sm">Pre-book Free</a>
+  </nav>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero__bg" aria-hidden="true"><img src="assets/img/env1.webp" alt=""></div>
+  <div class="hero__shade"></div>
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <img class="hero__logo" src="assets/img/logo.webp" alt="Sprouts and Lands official game logo" width="812" height="730">
+      <h1 class="sr-only">Sprouts and Lands</h1>
+      <p class="hero__tag">Tiny sprouts. Big magic.</p>
+      <p class="hero__intro">Plant glowing seedlings, wander sunlit hills and bring quiet meadows back to life with five colourful companions in a cozy pixel-art adventure.</p>
+      <div class="hero__ctas">
+        <a href="#prebook" class="btn btn--leaf">Pre-book Now · Free</a>
+        <a href="#about" class="btn btn--wood">Explore the Game</a>
+      </div>
+      <p class="hero__date"><span class="pix">24 FEB 2027 · 3:30 PM IST</span><br>Free on Steam &amp; Epic Games Store</p>
+    </div>
+    <div class="hero__art">
+      <div class="hero__slides frame">
+        <img src="assets/img/promo2.webp" alt="The five companions playing by a stream beside a giant sprout" class="is-on" width="1344" height="756">
+        <img data-src="assets/img/promo1.webp" alt="The companions gardening at sunset" width="1344" height="756">
+        <img data-src="assets/img/promo3.webp" alt="The companions gathered under a great tree at night" width="1344" height="756">
+        <img data-src="assets/img/promo4.webp" alt="The companions walking along a path through the hills" width="1344" height="756">
+      </div>
+      <div class="hero__dots" id="heroDots" role="tablist" aria-label="Choose promotional artwork"></div>
+    </div>
+  </div>
+  <div class="parade" id="parade" aria-label="The companions are walking across the meadow. Tap one to make it hop."></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="section about" id="about">
+  <div class="wrap about__grid">
+    <div class="about__text reveal">
+      <p class="eyebrow">About the game</p>
+      <h2 class="title">A little world that grows with you</h2>
+      <p>The meadows of the Lands have gone quiet. Its streams still run and its trees still stand, but the tiny sprouts that once filled it with magic have fallen asleep.</p>
+      <p>You join a cheerful crew of companions to wake them up again. Plant seeds, water them and watch tiny shoots blossom into lush groves, glowing mushrooms and twinkling night gardens. Every seed you grow opens a new path to explore.</p>
+      <p>There are no timers to beat and no fights to win. Take it slow, follow a winding trail, and find the little wonders hidden across the hills.</p>
+      <ul class="facts">
+        <li><b>Genre</b><span>Cozy Pixel-Art Adventure</span></li>
+        <li><b>Mode</b><span>Single Player</span></li>
+        <li><b>Developer</b><span>Mosslight Studio</span></li>
+        <li><b>Price</b><span>Free</span></li>
+      </ul>
+    </div>
+    <div class="about__art reveal">
+      <div class="frame frame--tilt">
+        <img src="assets/img/promo4.webp" alt="The companions setting off down a winding path through the hills" loading="lazy" width="1344" height="756">
+      </div>
+      <div class="loop">
+        <div class="loop__step"><img src="assets/icons/seeds.webp" alt="" loading="lazy"><span>Plant</span></div>
+        <i>›</i>
+        <div class="loop__step"><img src="assets/icons/water.webp" alt="" loading="lazy"><span>Water</span></div>
+        <i>›</i>
+        <div class="loop__step"><img src="assets/icons/sprout.webp" alt="" loading="lazy"><span>Grow</span></div>
+        <i>›</i>
+        <div class="loop__step"><img src="assets/icons/map.webp" alt="" loading="lazy"><span>Explore</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CHARACTERS ============ -->
+<section class="section chars" id="characters">
+  <div class="wrap">
+    <div class="center reveal">
+      <p class="eyebrow">Character showcase</p>
+      <h2 class="title">Meet the companions</h2>
+      <p class="lede">Pick a companion. Switch poses, make them walk, or tap them to say hello.</p>
+    </div>
+    <div class="chars__picker reveal" id="charPicker" role="tablist" aria-label="Choose a companion"></div>
+    <div class="stage reveal" id="stage">
+      <div class="stage__scene">
+        <div class="stage__ground"></div>
+        <div class="bubble" id="bubble" aria-live="polite"></div>
+        <button class="stage__char" id="stageChar" aria-label="Tap the companion to say hello">
+          <img id="stageImg" src="assets/chars/lily-front.webp" alt="Lily, front view" width="240" height="240">
+          <span class="shadow"></span>
+        </button>
+        <div class="hearts" id="hearts" aria-hidden="true"></div>
+      </div>
+      <div class="stage__info panel">
+        <p class="stage__colour" id="charColour">Pink</p>
+        <h3 class="stage__name pix" id="charName">Lily</h3>
+        <p class="stage__role" id="charRole">The Gentle Gardener</p>
+        <p id="charDesc"></p>
+        <dl class="traits" id="charTraits"></dl>
+        <div class="poses" role="group" aria-label="Pose">
+          <button class="pose is-on" data-pose="front">Front</button>
+          <button class="pose" data-pose="side">Side</button>
+          <button class="pose" data-pose="walk">Walk</button>
+          <button class="pose pose--play" data-pose="anim" aria-pressed="false">▶ Animate</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="section features" id="features">
+  <div class="wrap">
+    <div class="center reveal">
+      <p class="eyebrow">Game features</p>
+      <h2 class="title">What makes it cozy</h2>
+    </div>
+    <div class="feat-grid">
+      <article class="feat reveal">
+        <div class="feat__art"><img src="assets/img/env1-sm.webp" alt="Rolling green hills with a stream and a large tree" loading="lazy"></div>
+        <img class="feat__icon" src="assets/icons/map.webp" alt="" loading="lazy">
+        <h3>Whimsical Pixel World</h3>
+        <p>Wander hand-crafted pixel landscapes full of rolling hills, winding paths, leafy trees and mushrooms, lit beautifully from bright mornings to starry twilights.</p>
+      </article>
+      <article class="feat reveal">
+        <div class="feat__art feat__art--chars">
+          <img src="assets/chars/lily-front.webp" alt="Lily" loading="lazy"><img src="assets/chars/bob-front.webp" alt="Bob" loading="lazy"><img src="assets/chars/bat-front.webp" alt="Bat" loading="lazy"><img src="assets/chars/honey-front.webp" alt="Honey" loading="lazy"><img src="assets/chars/twinkle-front.webp" alt="Twinkle" loading="lazy">
+        </div>
+        <img class="feat__icon" src="assets/icons/star.webp" alt="" loading="lazy">
+        <h3>Charming Companion Cast</h3>
+        <p>Meet five distinct characters: Pink, Light Blue, Black, Yellow and Rainbow. Each brings their own lively charm to every outing and discovery.</p>
+      </article>
+      <article class="feat reveal">
+        <div class="feat__art feat__art--garden" id="miniGarden" title="Tap a plot to plant">
+          <!-- filled by JS -->
+        </div>
+        <img class="feat__icon" src="assets/icons/sprout.webp" alt="" loading="lazy">
+        <h3>Grow &amp; Nurture</h3>
+        <p>Plant, water and care for sprouting flora as tiny shoots blossom into lush groves. <em>Try it: tap the plots above to plant and water.</em></p>
+      </article>
+      <article class="feat reveal">
+        <div class="feat__art"><img src="assets/img/env4-sm.webp" alt="A twilight lake with a willow tree, a dock and a waterfall" loading="lazy"></div>
+        <img class="feat__icon" src="assets/icons/lantern.webp" alt="" loading="lazy">
+        <h3>Relaxed Exploration</h3>
+        <p>Explore peaceful valleys, streams and open trails at your own pace, and discover the little wonders hidden throughout the world.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ENVIRONMENTS ============ -->
+<section class="section worlds" id="worlds">
+  <div class="wrap">
+    <div class="center reveal">
+      <p class="eyebrow eyebrow--light">Environments</p>
+      <h2 class="title title--light">Explore the Lands</h2>
+      <p class="lede lede--light">Four regions, each with its own light, music and secrets.</p>
+    </div>
+    <div class="world reveal">
+      <div class="world__view" id="worldView">
+        <img id="worldImg" src="assets/img/env1.webp" alt="" loading="lazy" width="1344" height="756">
+        <div class="world__card panel">
+          <p class="world__num pix" id="worldNum">REGION 01</p>
+          <h3 id="worldName">Whispering Meadow</h3>
+          <p id="worldDesc"></p>
+          <p class="world__time" id="worldTime"></p>
+        </div>
+        <button class="world__arrow world__arrow--prev" id="worldPrev" aria-label="Previous environment">‹</button>
+        <button class="world__arrow world__arrow--next" id="worldNext" aria-label="Next environment">›</button>
+      </div>
+      <div class="world__thumbs" id="worldThumbs" role="tablist" aria-label="Choose an environment"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="section gallery" id="gallery">
+  <div class="wrap">
+    <div class="center reveal">
+      <p class="eyebrow">Gameplay gallery</p>
+      <h2 class="title">A peek at the game</h2>
+      <p class="lede">Tap any screenshot to open it full size. Use the arrow keys or swipe to browse.</p>
+    </div>
+    <div class="carousel reveal" id="carousel">
+      <button class="carousel__btn carousel__btn--prev" id="carPrev" aria-label="Previous screenshot">‹</button>
+      <div class="carousel__track" id="carTrack"></div>
+      <button class="carousel__btn carousel__btn--next" id="carNext" aria-label="Next screenshot">›</button>
+    </div>
+    <div class="carousel__dots" id="carDots"></div>
+  </div>
+</section>
+
+<!-- ============ RELEASE ============ -->
+<section class="section release" id="release">
+  <div class="release__bg" aria-hidden="true"><img src="assets/img/env2.webp" alt="" loading="lazy"></div>
+  <div class="wrap release__inner">
+    <div class="center reveal">
+      <p class="eyebrow eyebrow--light">Release information</p>
+      <h2 class="title title--light">The Lands open soon</h2>
+    </div>
+    <div class="countdown reveal" id="countdown" aria-label="Countdown to release">
+      <div><b id="cdD">00</b><span>Days</span></div>
+      <div><b id="cdH">00</b><span>Hours</span></div>
+      <div><b id="cdM">00</b><span>Minutes</span></div>
+      <div><b id="cdS">00</b><span>Seconds</span></div>
+    </div>
+    <div class="info-grid reveal">
+      <div class="info panel"><img src="assets/icons/sunseed.webp" alt="" loading="lazy"><span>Release date</span><b>24 February 2027</b></div>
+      <div class="info panel"><img src="assets/icons/lantern.webp" alt="" loading="lazy"><span>Release time</span><b>3:30 PM IST</b></div>
+      <div class="info panel"><img src="assets/icons/bag.webp" alt="" loading="lazy"><span>Platforms</span><b>Steam &amp; Epic Games Store</b></div>
+      <div class="info panel"><img src="assets/icons/coin.webp" alt="" loading="lazy"><span>Price</span><b>Free</b></div>
+    </div>
+    <div class="center reveal">
+      <a href="#prebook" class="btn btn--leaf">Pre-book your free copy</a>
+      <a href="#prebook" class="btn btn--wood" data-platform="Steam">Pre-book for Steam</a>
+      <a href="#prebook" class="btn btn--wood" data-platform="Epic Games Store">Pre-book for Epic</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRE-BOOK ============ -->
+<section class="section prebook" id="prebook">
+  <div class="wrap prebook__grid">
+    <div class="prebook__side reveal">
+      <p class="eyebrow">Pre-booking</p>
+      <h2 class="title">Save your seat in the meadow</h2>
+      <p>The game is <b>free</b>. Pre-book now and we'll keep a seedling with your name on it for launch day: <b>24 February 2027, 3:30 PM IST</b>.</p>
+      <ul class="ticks">
+        <li>No payment, ever</li>
+        <li>Choose Steam or Epic Games Store</li>
+        <li>Get a booking ID you can look up anytime</li>
+      </ul>
+      <img class="prebook__buddy" id="buddy" src="assets/chars/honey-front.webp" alt="Honey cheering you on" width="160" height="160">
+    </div>
+
+    <div class="book panel reveal">
+      <div class="book__tabs" role="tablist">
+        <button role="tab" class="book__tab is-on" id="tabNew" aria-selected="true" aria-controls="paneNew">Pre-book</button>
+        <button role="tab" class="book__tab" id="tabFind" aria-selected="false" aria-controls="paneFind">Find my booking</button>
+      </div>
+
+      <!-- New booking -->
+      <div class="book__pane" id="paneNew" role="tabpanel" aria-labelledby="tabNew">
+        <form id="bookForm" novalidate>
+          <div class="field">
+            <label for="fName">Full name <i>*</i></label>
+            <input id="fName" name="name" type="text" autocomplete="name" placeholder="e.g. Maya Green" maxlength="60">
+            <p class="err" id="errName" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="fEmail">Email address <i>*</i></label>
+            <input id="fEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="100">
+            <p class="err" id="errEmail" aria-live="polite"></p>
+          </div>
+          <fieldset class="field">
+            <legend>Preferred platform <i>*</i></legend>
+            <div class="plats">
+              <label class="plat"><input type="radio" name="platform" value="Steam"><span><b>Steam</b><small>PC · Valve</small></span></label>
+              <label class="plat"><input type="radio" name="platform" value="Epic Games Store"><span><b>Epic Games Store</b><small>PC · Epic</small></span></label>
+            </div>
+            <p class="err" id="errPlat" aria-live="polite"></p>
+          </fieldset>
+          <div class="field">
+            <label class="check"><input type="checkbox" id="fConfirm" name="confirm"><span>I confirm I'd like to pre-book the free game <b>Sprouts and Lands</b>.</span></label>
+            <p class="err" id="errConfirm" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--leaf btn--block" type="submit">Confirm Pre-booking</button>
+        </form>
+      </div>
+
+      <!-- Confirmation -->
+      <div class="book__pane" id="paneDone" hidden>
+        <div class="done">
+          <img src="assets/icons/rainbow.webp" alt="" class="done__icon">
+          <h3 class="pix">You're booked!</h3>
+          <p>Your seedling is planted. Keep this booking ID to view your details later.</p>
+          <div class="ticket">
+            <span>Booking ID</span>
+            <b id="doneId">SNL-XXXXXX</b>
+            <button class="copy" id="copyId" type="button">Copy</button>
+          </div>
+          <dl class="details" id="doneDetails"></dl>
+          <div class="done__actions">
+            <button class="btn btn--wood btn--sm" id="againBtn" type="button">Book another</button>
+            <button class="btn btn--leaf btn--sm" id="viewBtn" type="button">View booking</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Lookup -->
+      <div class="book__pane" id="paneFind" role="tabpanel" aria-labelledby="tabFind" hidden>
+        <form id="findForm" novalidate>
+          <div class="field">
+            <label for="fId">Booking ID</label>
+            <input id="fId" type="text" placeholder="SNL-XXXXXX" autocomplete="off" spellcheck="false" maxlength="20">
+            <p class="err" id="errId" aria-live="polite"></p>
+          </div>
+          <button class="btn btn--leaf btn--block" type="submit">Look up booking</button>
+        </form>
+        <div class="found" id="found" hidden>
+          <h3 class="pix">Booking found</h3>
+          <dl class="details" id="foundDetails"></dl>
+        </div>
+        <div class="recent" id="recent"></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div>
+      <img src="assets/img/logo.webp" alt="Sprouts and Lands logo" class="footer__logo" loading="lazy" width="160" height="144">
+      <p>A cozy pixel-art adventure by <b>Mosslight Studio</b>.</p>
+    </div>
+    <div>
+      <h4 class="pix">Explore</h4>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#characters">Characters</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#worlds">Environments</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#prebook">Pre-book</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="pix">Game info</h4>
+      <ul class="footer__info">
+        <li>Release: 24 Feb 2027, 3:30 PM IST</li>
+        <li>Platforms: Steam &amp; Epic Games Store</li>
+        <li>Price: Free</li>
+        <li>Genre: Cozy Pixel-Art Adventure</li>
+        <li>Mode: Single Player</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="pix">Follow us</h4>
+      <div class="socials">
+        <a href="#" aria-label="X / Twitter (placeholder)" title="X / Twitter"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h7l4.8 6.3zm-1.2 18h1.7L7.4 3.9H5.6z"/></svg></a>
+        <a href="#" aria-label="Instagram (placeholder)" title="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM12 2c-2.7 0-3 0-4.1.1C4.2 2.2 2.2 4.2 2.1 7.9 2 9 2 9.3 2 12s0 3 .1 4.1c.1 3.7 2.1 5.7 5.8 5.8 1.1.1 1.4.1 4.1.1s3 0 4.1-.1c3.7-.1 5.7-2.1 5.8-5.8.1-1.1.1-1.4.1-4.1s0-3-.1-4.1c-.1-3.7-2.1-5.7-5.8-5.8C15 2 14.7 2 12 2zm0 1.8c2.7 0 3 0 4 .1 2.7.1 4 1.4 4.1 4.1.1 1 .1 1.3.1 4s0 3-.1 4c-.1 2.7-1.4 4-4.1 4.1-1 .1-1.3.1-4 .1s-3 0-4-.1c-2.7-.1-4-1.4-4.1-4.1-.1-1-.1-1.3-.1-4s0-3 .1-4C4 5.3 5.3 4 8 3.9c1-.1 1.3-.1 4-.1z"/></svg></a>
+        <a href="#" aria-label="YouTube (placeholder)" title="YouTube"><svg viewBox="0 0 24 24"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3z"/></svg></a>
+        <a href="#" aria-label="Discord (placeholder)" title="Discord"><svg viewBox="0 0 24 24"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.5 9.1-.3 13.7.1 18.2a19.9 19.9 0 0 0 6 3l1.3-2.1a13 13 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4a13 13 0 0 1-2 1l1.3 2.1a19.8 19.8 0 0 0 6-3c.5-5.2-.8-9.7-3.6-13.8zM8 15.5c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.7 8 10.7s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z"/></svg></a>
+      </div>
+      <p class="footer__note">Social links are placeholders.</p>
+    </div>
+  </div>
+  <div class="footer__bottom">
+    <p>© 2026 Mosslight Studio. Sprouts and Lands is a fictional game created for a website challenge. All rights reserved.</p>
+    <a href="#home" class="pix">▲ Back to top</a>
+  </div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer" hidden>
+  <button class="lightbox__close" id="lbClose" aria-label="Close viewer">✕</button>
+  <button class="lightbox__nav lightbox__nav--prev" id="lbPrev" aria-label="Previous screenshot">‹</button>
+  <figure>
+    <img id="lbImg" src="" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lightbox__nav lightbox__nav--next" id="lbNext" aria-label="Next screenshot">›</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
